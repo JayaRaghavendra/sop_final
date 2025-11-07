@@ -1,0 +1,5 @@
+checks
+Confirm manufacturing date against documentation
+Ensure no duplicate receipt exists in MB51
+check food list count is matching
+validate email domain
